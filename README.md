@@ -4,7 +4,7 @@
 [![License: BSD-3-Clause](https://img.shields.io/badge/License-BSD--3--Clause-green.svg)](LICENSE)
 
 > [!TIP]
-> The models and functionality in this repository are being integrated into [UniFace](https://github.com/yakhyo/uniface) — an all-in-one face analysis toolkit.<br>
+> The models and functionality in this repository are **integrated into [UniFace](https://github.com/yakhyo/uniface)**, a unified face analysis library for Python.<br>
 > [![PyPI Version](https://img.shields.io/pypi/v/uniface.svg)](https://pypi.org/project/uniface/) [![GitHub Stars](https://img.shields.io/github/stars/yakhyo/uniface)](https://github.com/yakhyo/uniface/stargazers)
 
 PyTorch inference, ONNX export, and ONNX Runtime inference for [FaceAttribNet](https://github.com/qualcomm/ai-hub-models/tree/main/src/qai_hub_models/models/face_attrib_net) — a lightweight model that predicts five face attributes at once from a 128×128 face crop. Uses [UniFace](https://github.com/yakhyo/uniface) for face detection.

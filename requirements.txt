@@ -1,4 +1,4 @@
-uniface>=3.3.0
+uniface>=4.1.0
 torch
 onnx
 onnxruntime
